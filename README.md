@@ -5,23 +5,26 @@
 <p>
   Fullstack developer with 12 years of experience working with PHP, MySQL and Javascript .
 </p>
-<a href="https://www.linkedin.com/in/marciojalber/">
-  <img 
-      alt="linkedin icon" 
-      width="30px" 
-      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0_S9u0E4nfTVlP_bAFLbT-9S36gmXTST14RORzUOKxA&s"
-  />
-  LinkedIn
-</a>
-<a href="https://avatars.githubusercontent.com/u/41718343?s=200&v=4">
-  <img 
-      alt="linkedin icon" 
-      width="30px" 
-      src="https://avatars.githubusercontent.com/u/41718343?s=200&v=4"
-  />
-  LeetCode
-</a>
-[LeetCode](https://www.linkedin.com/in/marciojalber/)"
+<div>
+  <a href="https://www.linkedin.com/in/marciojalber/">
+    <img 
+        alt="linkedin icon" 
+        width="15px" 
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0_S9u0E4nfTVlP_bAFLbT-9S36gmXTST14RORzUOKxA&s"
+    />
+    LinkedIn
+  </a>
+</div>
+<div>
+  <a href="https://avatars.githubusercontent.com/u/41718343?s=200&v=4">
+    <img 
+        alt="linkedin icon" 
+        width="30px" 
+        src="https://avatars.githubusercontent.com/u/41718343?s=200&v=4"
+    />
+    LeetCode
+  </a>
+</div>
 
 
 ---
