@@ -2,16 +2,17 @@
 
 **`FullStack Developer`**
 
+<br/>
 <p>
   Fullstack developer with 12 years of experience working with PHP, MySQL and Javascript .
 </p>
 <div>
+  <img 
+      alt="linkedin icon" 
+      width="15px" 
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0_S9u0E4nfTVlP_bAFLbT-9S36gmXTST14RORzUOKxA&s"
+  />
   <a href="https://www.linkedin.com/in/marciojalber/">
-    <img 
-        alt="linkedin icon" 
-        width="15px" 
-        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0_S9u0E4nfTVlP_bAFLbT-9S36gmXTST14RORzUOKxA&s"
-    />
     LinkedIn
   </a>
 </div>
@@ -19,8 +20,16 @@
 
 ---
 
-### 🤖 Tech and languages
+### 📊 Technologies
 
+<img 
+    align="left" 
+    alt="Apache httpd" 
+    title="Apache httpd"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg"
+/>
 <img 
     align="left" 
     alt="PHP" 
@@ -71,14 +80,6 @@
 />
 <img 
     align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
     alt="Vue.js"
     title="Vue.js" 
     width="30px" 
@@ -95,30 +96,20 @@
 />
 <img 
     align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
     alt="CSS" 
     title="CSS"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
 />
-<!--
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
--->
 
 <br/>
 <br/>
@@ -126,18 +117,30 @@
 
 ---
 
-### Statitics
+### 📈 Statitics
 
 <div>
+  <img 
+      alt="LeetCode icon" 
+      width="15px" 
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/leetcode/leetcode-original.svg"
+  />
   <a href="https://leetcode.com/u/marciojalber/">
-    <img 
-        alt="LeetCode icon" 
-        width="15px" 
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/leetcode/leetcode-original.svg"
-    />
     LeetCode
   </a>
 </div>
+<br/>
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/marciojalber?theme=catppuccinMocha&font=Roboto&ext=activity)
+![LeetCode Stats](https://leetcard.jacoblin.cool/marciojalber?theme=catppuccinMocha&font=Roboto)
 
+---
+
+### 🚀 Projects
+
+#### JF Lang
+
+---
+
+### 🚀 Languages
+
+🏠 Portuguese | 🌎 English
