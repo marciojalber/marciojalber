@@ -15,16 +15,6 @@
     LinkedIn
   </a>
 </div>
-<div>
-  <a href="https://avatars.githubusercontent.com/u/41718343?s=200&v=4">
-    <img 
-        alt="linkedin icon" 
-        width="15px" 
-        src="https://avatars.githubusercontent.com/u/41718343?s=200&v=4"
-    />
-    LeetCode
-  </a>
-</div>
 
 
 ---
@@ -138,5 +128,9 @@
 
 ### Statitics
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/marciojalber?theme=catppuccinMocha&font=Roboto&ext=activity)
+<div>
+  <a href="https://leetcode.com/u/marciojalber/">
+    ![LeetCode Stats](https://leetcard.jacoblin.cool/marciojalber?theme=catppuccinMocha&font=Roboto&ext=activity)
+  </a>
+</div>
 
