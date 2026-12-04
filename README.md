@@ -19,7 +19,7 @@
   <a href="https://avatars.githubusercontent.com/u/41718343?s=200&v=4">
     <img 
         alt="linkedin icon" 
-        width="30px" 
+        width="15px" 
         src="https://avatars.githubusercontent.com/u/41718343?s=200&v=4"
     />
     LeetCode
@@ -132,23 +132,3 @@
 
 <br/>
 <br/>
-
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=marciojalber&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=marciojalber&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=10" 
-  />
-
-</p>
