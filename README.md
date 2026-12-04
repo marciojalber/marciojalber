@@ -128,9 +128,5 @@
 
 ### Statitics
 
-<div>
-  <a href="https://leetcode.com/u/marciojalber/">
-    ![LeetCode Stats](https://leetcard.jacoblin.cool/marciojalber?theme=catppuccinMocha&font=Roboto&ext=activity)
-  </a>
-</div>
+![LeetCode Stats](https://leetcard.jacoblin.cool/marciojalber?theme=catppuccinMocha&font=Roboto&ext=activity)
 
