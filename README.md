@@ -138,5 +138,6 @@
     LeetCode
   </a>
 </div>
+
 ![LeetCode Stats](https://leetcard.jacoblin.cool/marciojalber?theme=catppuccinMocha&font=Roboto&ext=activity)
 
