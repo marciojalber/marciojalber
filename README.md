@@ -128,5 +128,15 @@
 
 ### Statitics
 
+<div>
+  <a href="https://leetcode.com/u/marciojalber/">
+    <img 
+        alt="LeetCode icon" 
+        width="15px" 
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/leetcode/leetcode-original.svg"
+    />
+    LeetCode
+  </a>
+</div>
 ![LeetCode Stats](https://leetcard.jacoblin.cool/marciojalber?theme=catppuccinMocha&font=Roboto&ext=activity)
 
