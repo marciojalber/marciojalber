@@ -20,7 +20,7 @@
 
 ---
 
-### 📊 Technologies
+### ⚙️ Technologies
 
 <img 
     align="left" 
@@ -141,6 +141,6 @@
 
 ---
 
-### 🚀 Languages
+### 🗣️ Languages
 
 🏠 Portuguese | 🌎 English
