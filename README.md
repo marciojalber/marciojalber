@@ -3,9 +3,9 @@
 **`FullStack Developer`**
 
 <br/>
-<p>
-  Fullstack developer with 12 years of experience working with PHP, MySQL and Javascript .
-</p>
+<div>
+  Fullstack developer with 12 years of experience working with PHP, MySQL and Javascript.
+</div>
 <div>
   <img 
       alt="linkedin icon" 
@@ -135,12 +135,12 @@
 
 ---
 
-### 🚀 Projects
+### 🗣️ Languages
 
-#### JF Lang
+🏠 Portuguese • 🌎 English
 
 ---
 
-### 🗣️ Languages
+### 🚀 Projects
 
-🏠 Portuguese | 🌎 English
+#### JF Lang
