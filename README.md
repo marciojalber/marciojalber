@@ -4,7 +4,10 @@
 
 <br/>
 <div>
-  Fullstack developer with 12 years of experience working with PHP, MySQL and Javascript. I've been working with Go in the last 18 months.
+  Fullstack developer with 12 years of experience working with PHP, MySQL and Javascript.
+<div>
+<div>
+  I've been working with Go in the last 18 months.
 </div>
 <div>
   <img 
